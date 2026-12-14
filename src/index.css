@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+
+/* 经营后台：状态警示保留原有红、黄、绿语义 */
+:root{
+ --color-stone-50:#f3f7f7;--color-stone-100:#e9f0ef;--color-stone-200:#d8e5e3;
+ --color-stone-300:#bfcecc;--color-stone-400:#667e7b;--color-stone-500:#546d6a;
+ --color-stone-600:#415957;--color-stone-700:#2c5350;--color-stone-800:#104943;--color-stone-900:#103b38;
+}
+body{font-variant-numeric:tabular-nums}
+.ops-bar{height:66px;box-shadow:0 1px 8px #153d3707}
+.ops-bar>p:first-child{display:flex;align-items:center;gap:10px;letter-spacing:.02em}
+.ops-bar select,.ops-bar summary{border-color:#d3e1df;border-radius:9px;padding:7px 12px}
+.ops-sidebar{background:linear-gradient(166deg,#113e3d,#092e31);border:0;width:218px}
+.ops-sidebar nav{padding:26px 14px}
+.ops-sidebar h2{font-size:12px;color:#95bcb7;letter-spacing:.09em;margin-bottom:10px}
+.ops-sidebar li+li{margin-top:4px}
+.ops-sidebar nav a{display:flex;align-items:center;gap:10px;color:#d9eae7;padding:11px 12px;border-radius:10px}
+.ops-sidebar nav svg{flex-shrink:0;color:#94c7bb}
+.ops-sidebar a:hover{background:#1a514f;color:white}
+.ops-sidebar a[aria-current=page]{background:#127769;color:white;box-shadow:0 3px 10px #031f231a}
+.ops-sidebar a[aria-current=page] svg{color:#befff0}
+.ops-sidebar>div{border-color:#ffffff20}.ops-sidebar>div a{color:#c2dcd7}
+.ops-home{max-width:1480px;margin:auto;padding:28px 3%}
+.ops-hero{position:relative;isolation:isolate;overflow:hidden;border-radius:20px;display:flex;align-items:center;gap:44px;padding:30px 36px;min-height:180px;color:white;background:linear-gradient(115deg,#0d4d49,#0c796c 65%,#229b81)}
+.store-art{position:absolute;right:0;bottom:0;width:min(43%,495px);z-index:-1}
+.hero-kicker{color:#a0e3cf;font:600 12px/1.5 system-ui;letter-spacing:.13em}
+.ops-hero h1{font-size:32px;color:white;margin:8px 0 10px}
+.ops-hero p{color:#e0f9f3}
+.ops-hero>p{border-left:1px solid #95cfc48a;padding-left:36px;display:flex;align-items:baseline;gap:9px;font-size:15px}
+.ops-hero>p span{font:600 40px/1.1 system-ui;color:#fff2ca}
+.attention-list>a{border:1px solid #d7e5e3;min-height:285px;padding:26px;box-shadow:0 5px 18px #10353308;gap:6px}
+.attention-list>a:hover{border-color:#75b9ab;box-shadow:0 9px 30px #0a594316}
+.attention-list>a>div:first-child>p{display:inline-flex;align-items:center;gap:10px;color:#14655d;white-space:nowrap}
+.attention-list>a>div:first-child>p:before{content:'☷';display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:#dff5ee;font:22px system-ui}
+.attention-list>a[data-topic=director]>div:first-child>p:before{content:'✦';color:#7452b0;background:#f1ecff}
+.attention-list>a[data-topic=customer-feedback]>div:first-child>p:before{content:'…';background:#fff1db;color:#9d580d;font-weight:bold;line-height:1;padding-bottom:8px}
+.attention-list h3{font-size:23px;letter-spacing:.01em}
+.attention-list>a>p{font-size:15px;line-height:1.85;margin:0 0 26px}
+.topic-footer{padding-top:18px;border-top:1px solid #e4edec;align-items:center}
+.topic-footer>div{font-size:13px;line-height:1.7;color:#58716d}
+.topic-footer>span,main button.bg-stone-900{background:#086f63;box-shadow:0 2px 4px #0c4a4221}
+main button.bg-stone-900:hover:not(:disabled),.attention-list>a:hover .topic-footer>span{background:#07574f}
+main .rounded-2xl.bg-white{box-shadow:0 4px 14px #153d3709}
+main table th{color:#365957;background:#edf5f3}
+main table tr:hover td{background:#f1faf7}
+main textarea:focus,main select:focus{border-color:#15907f;outline:3px solid #cdebe4}
+:focus-visible{outline:3px solid #52bba9;outline-offset:2px}
+main dialog{border:1px solid #cce2dd;box-shadow:0 24px 80px #053d3833}
+main dialog form button{background:#086f63;color:white}
+main dialog form button:hover{background:#07574f}
+@media(max-width:1200px){.ops-sidebar{width:196px}.ops-hero{gap:20px;padding:25px}.attention-list>a{padding:20px}.topic-footer{align-items:flex-start;flex-direction:column}.ops-hero>p{padding-left:20px}}
+
+
+.ops-sidebar nav a span{white-space:normal;line-height:1.5}
+.ops-sidebar>div a[aria-current=page]{background:transparent;box-shadow:none;color:#b2d7d0}
+.ops-sidebar>div a:hover{background:#1a514f}
+.ops-sidebar nav a{padding-inline:9px;gap:8px}
+.ops-sidebar nav a span{font-size:13px}

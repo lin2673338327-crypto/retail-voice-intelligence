@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+numpy
+imageio-ffmpeg==0.8.2
+sherpa-onnx==2.0.4
+sherpa-onnx-core==2.0.4
