@@ -4,11 +4,13 @@
 
 React / TypeScript / 可选本地语音识别
 
-[体验三个回执场景](docs/case-study.md) · [查看日报界面](screenshots/daily.png) · [阅读业务规则](src/service/daily-report.ts)
+[体验三个回执场景](docs/case-study.md) · [查看日报界面](https://cdn.jsdelivr.net/gh/lin2673338327-crypto/retail-voice-intelligence@75fbcc7fd774ab2564eafae8f263537eabb4a748/screenshots/daily.png) · [阅读业务规则](src/service/daily-report.ts)
 
 门店、人员和日报均使用**测试数据**，OA 回执由系统模拟。
 
-![门店经营概览](screenshots/stores.png)
+![门店经营概览](https://cdn.jsdelivr.net/gh/lin2673338327-crypto/retail-voice-intelligence@75fbcc7fd774ab2564eafae8f263537eabb4a748/screenshots/stores.png)
+
+[查看大图](https://cdn.jsdelivr.net/gh/lin2673338327-crypto/retail-voice-intelligence@75fbcc7fd774ab2564eafae8f263537eabb4a748/screenshots/stores.png) · [仓库原图](screenshots/stores.png)
 
 ## 从门店事件到店长日报
 
@@ -38,7 +40,9 @@ npm run dev
 2. 进入店长日报，核对内容，按页面提示完成检查与确认。
 3. 在「演示与系统记录」中选择「超时未知后查到已接收」。提交后点击「查回执」，日报状态将更新为「已提交」。
 
-![店长日报核对与提交流程](screenshots/daily.png)
+![店长日报核对与提交流程](https://cdn.jsdelivr.net/gh/lin2673338327-crypto/retail-voice-intelligence@75fbcc7fd774ab2564eafae8f263537eabb4a748/screenshots/daily.png)
+
+[查看大图](https://cdn.jsdelivr.net/gh/lin2673338327-crypto/retail-voice-intelligence@75fbcc7fd774ab2564eafae8f263537eabb4a748/screenshots/daily.png) · [仓库原图](screenshots/daily.png)
 
 草稿和回执保存在当前浏览器中。
 
