@@ -4,9 +4,17 @@
 
 React / TypeScript / 可选本地语音识别
 
-[体验三个回执场景](docs/case-study.md) · [查看日报界面](https://cdn.jsdelivr.net/gh/lin2673338327-crypto/retail-voice-intelligence@75fbcc7fd774ab2564eafae8f263537eabb4a748/screenshots/daily.png) · [阅读业务规则](src/service/daily-report.ts)
+[系统架构与目录](docs/architecture.md) · [体验三个回执场景](docs/case-study.md) · [查看日报界面](https://cdn.jsdelivr.net/gh/lin2673338327-crypto/retail-voice-intelligence@75fbcc7fd774ab2564eafae8f263537eabb4a748/screenshots/daily.png) · [阅读业务规则](src/service/daily-report.ts)
+
+## 店长的一次日报提交
 
 门店、人员和日报均使用**测试数据**，OA 回执由系统模拟。
+
+| 在哪里看 | 可以做什么 |
+|---|---|
+| 门店概览 | 找到当天需要复核的经营事件 |
+| 店长日报 | 核对内容，补齐缺失栏目，确认提交 |
+| 演示与系统记录 | 模拟网络超时，查回执，判断是否需要重试 |
 
 ![门店经营概览](https://cdn.jsdelivr.net/gh/lin2673338327-crypto/retail-voice-intelligence@75fbcc7fd774ab2564eafae8f263537eabb4a748/screenshots/stores.png)
 
